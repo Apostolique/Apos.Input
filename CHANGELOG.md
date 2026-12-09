@@ -6,6 +6,10 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 
 ## [Unreleased]
 
+Nothing yet!
+
+## [3.2.2] - 2026-12-08
+
 ### Fixed
 
 - InputHelper.Setup crashing on Android with MonoGame
@@ -163,7 +167,8 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 
 - Everything!
 
-[Unreleased]: https://github.com/Apostolique/Apos.Input/compare/v3.2.1...HEAD
+[Unreleased]: https://github.com/Apostolique/Apos.Input/compare/v3.2.2...HEAD
+[3.2.2]: https://github.com/Apostolique/Apos.Input/compare/v3.2.1...v3.2.2
 [3.2.1]: https://github.com/Apostolique/Apos.Input/compare/v3.2.0...v3.2.1
 [3.2.0]: https://github.com/Apostolique/Apos.Input/compare/v3.1.0...v3.2.0
 [3.1.0]: https://github.com/Apostolique/Apos.Input/compare/v3.0.1...v3.1.0
