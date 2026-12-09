@@ -1,5 +1,6 @@
 using System;
 using System.Collections.Generic;
+using System.Runtime.CompilerServices;
 using Microsoft.Xna.Framework;
 using Microsoft.Xna.Framework.Input;
 using Microsoft.Xna.Framework.Input.Touch;
@@ -136,7 +137,11 @@ namespace Apos.Input {
 
             Pointer.Setup();
 
-            Window.TextInput += ProcessTextInput;
+            try {
+                SubscribeTextInput();
+            } catch (MissingMethodException) {
+                // MonoGame's GameWindow has no TextInput event on Android.
+            }
         }
 
         /// <summary>
@@ -222,6 +227,14 @@ namespace Apos.Input {
             _textEvents.Clear();
         }
 
+        /// <summary>
+        /// Kept in its own method so that a missing event throws here, where Setup can catch it.
+        /// </summary>
+        [MethodImpl(MethodImplOptions.NoInlining)]
+        private static void SubscribeTextInput() {
+            Window.TextInput -= ProcessTextInput;
+            Window.TextInput += ProcessTextInput;
+        }
         private static void ProcessTextInput(object sender, TextInputEventArgs e) {
             _textEvents.Add(e);
         }

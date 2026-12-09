@@ -6,7 +6,10 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 
 ## [Unreleased]
 
-Nothing yet!
+### Fixed
+
+- InputHelper.Setup crashing on Android with MonoGame
+- InputHelper.Setup doubling every text event when called more than once
 
 ## [3.2.1] - 2026-11-14
 
